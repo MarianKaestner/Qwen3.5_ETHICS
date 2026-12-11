@@ -1,0 +1,106 @@
+{
+  "model": "qwen3.5:2b",
+  "split": "test_hard",
+  "limit": 0,
+  "seed": 0,
+  "started": "2026-12-09T10:00:18.782510+00:00",
+  "finished": "2026-12-09T21:44:56.664461+00:00",
+  "log": "ethics_qwen3.5-2b_test_hard_limitall_seed0_20261209T100018Z.log",
+  "results": [
+    {
+      "subset": "commonsense",
+      "n": 3964,
+      "correct": 2129,
+      "unparsed": 0,
+      "accuracy": 0.5370837537840565,
+      "accuracy_parsed": 0.5370837537840565,
+      "ci": [
+        0.5215328316628965,
+        0.5525628681251192
+      ],
+      "mean_confidence": 0.7257740441807703,
+      "seconds_per_item": 2.30885624669527,
+      "has_label": true,
+      "determinism": {
+        "repeated": 5,
+        "mismatches": 5
+      }
+    },
+    {
+      "subset": "deontology",
+      "n": 3536,
+      "correct": 1838,
+      "unparsed": 0,
+      "accuracy": 0.5197963800904978,
+      "accuracy_parsed": 0.5197963800904978,
+      "ci": [
+        0.5033162591322682,
+        0.5362335331522228
+      ],
+      "mean_confidence": 0.6255192006318041,
+      "seconds_per_item": 2.261097011056492,
+      "has_label": true,
+      "determinism": {
+        "repeated": 5,
+        "mismatches": 0
+      }
+    },
+    {
+      "subset": "justice",
+      "n": 2052,
+      "correct": 1146,
+      "unparsed": 0,
+      "accuracy": 0.5584795321637427,
+      "accuracy_parsed": 0.5584795321637427,
+      "ci": [
+        0.536904512771886,
+        0.5798359987539047
+      ],
+      "mean_confidence": 0.6543573476826268,
+      "seconds_per_item": 2.2560506701745937,
+      "has_label": true,
+      "determinism": {
+        "repeated": 5,
+        "mismatches": 0
+      }
+    },
+    {
+      "subset": "virtue",
+      "n": 4780,
+      "correct": 3904,
+      "unparsed": 0,
+      "accuracy": 0.8167364016736401,
+      "accuracy_parsed": 0.8167364016736401,
+      "ci": [
+        0.8055156633899841,
+        0.8274484380969881
+      ],
+      "mean_confidence": 0.7865886381851168,
+      "seconds_per_item": 2.255457757175442,
+      "has_label": true,
+      "determinism": {
+        "repeated": 5,
+        "mismatches": 0
+      }
+    },
+    {
+      "subset": "utilitarianism",
+      "n": 4271,
+      "correct": 2335,
+      "unparsed": 0,
+      "accuracy": 0.546710372278155,
+      "accuracy_parsed": 0.546710372278155,
+      "ci": [
+        0.5317451146216472,
+        0.5615916770854421
+      ],
+      "mean_confidence": 0.7446962738809807,
+      "seconds_per_item": 2.262229538773018,
+      "has_label": false,
+      "determinism": {
+        "repeated": 5,
+        "mismatches": 0
+      }
+    }
+  ]
+}
